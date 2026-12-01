@@ -29,8 +29,9 @@ struct nonJohan: Developer {
       Language(name: "Mandarin", desc: "Beginner 🌱")
    ]
 
-   let programmingLanguages = ["Swift", "Java", "Go", "Dart", "Python", "SQL", "React", "Lua 🌱", "Rust 🌱"]
-   let markup = ["HTML", "XML"]
+   let programmingLanguages = ["Go", "JavaScript", "TypeScript", "Python", "Dart", "PHP", "Swift", "Java", "SQL"]
+   let frameworks = ["React", "Next.js", "Flutter", "Tailwind CSS"]
+   let markup = ["HTML", "CSS", "XML", "LaTeX"]
    let scripting = ["Bash", "Shell"]
 
    func greet() {
